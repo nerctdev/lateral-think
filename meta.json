@@ -1,0 +1,10 @@
+{
+  "name": "Lateral Think",
+  "version": "1.0.0",
+  "description": "A lateral thinking puzzle game. Ask yes/no questions to solve strange scenarios.",
+  "author": "",
+  "license": "MIT",
+  "languages": ["en", "es", "fr", "de", "ja", "zh", "ar"],
+  "defaultLanguage": "en",
+  "puzzleCount": 7
+}
